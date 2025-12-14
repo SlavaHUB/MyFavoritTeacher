@@ -1,0 +1,118 @@
+header {
+    background: rgba(0, 255, 26, 1);
+    padding: 15px 0;
+}
+
+.container_header {
+    display: flex;
+    max-width: 1100px;
+    margin: auto;
+    align-items: center;
+}
+
+.nav_list {
+    display: flex;
+    list-style: none;
+}
+
+.nav_item {
+    margin-right: 40px;
+}
+
+nav {
+    margin-left: auto;
+}
+
+body {
+    margin: 0;
+}
+
+.nav_item {
+    color: rgba(0, 0, 0, 1);
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.home {
+    background: rgba(7, 151, 44, 1);
+    padding: 50px 0;
+}
+
+.container_home {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: auto;
+    max-width: 1100px;
+}
+
+.home_title {
+    color: rgba(228, 228, 228, 1);
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 400;
+    width: 300px;
+}
+
+.home_btn {
+    width: 219.5px;
+    height: 50px;
+    border-radius: 6px;
+    background: rgba(204, 150, 10, 1);
+ 
+    color: rgba(0, 0, 0, 1);
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.container_about {
+    display: flex;
+    align-items: center;
+
+    max-width: 1100px;
+    margin: auto;
+    justify-content: space-between;
+}
+
+.about {
+    padding: 50px 0;
+    background: rgba(7, 151, 44, 1);
+}
+
+.about_text {
+    color: rgba(228, 228, 228, 1);
+    font-family: Inter;
+    font-size: 28px;
+    font-weight: 400;
+    width: 438px;
+}
+
+.about_title {
+    text-align: center;
+    color: rgba(228, 228, 228, 1);
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.video_title{
+    text-align: center;
+    color: rgba(228, 228, 228, 1);
+    font-family: Montserrat;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.video{
+    background: rgba(7, 151, 44, 1);
+    text-align: center;
+    padding: 50px 0;
+}
+.main_video{
+    border-radius: 29px;
+    border: 50px solid rgba(36, 174, 0, 0.39);
+    width: 763.19px;
+    height: 433px;
+}
